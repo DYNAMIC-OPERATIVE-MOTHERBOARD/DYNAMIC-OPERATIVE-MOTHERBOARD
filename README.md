@@ -21,6 +21,10 @@ LARPDUO [@drfunkbeat](https://github.com/drfunkbeat) !!!
 
 <a href="https://github.com/pt-friendships">pt-friendzhipz</a>, <a href="https://github.com/pt-ship-nominations">pt-zhip-nominationz</a>
 
+D.O.M. of pt !!!
+
+<a href="https://github.com/pt-fandom">pt-fandom</a>
+
 andrew + zexual 1 of pt !!! 
 
 <a href="https://github.com/style-town">ztyle-town</a>, <a href="https://github.com/character-town">character-town</a>
@@ -31,7 +35,7 @@ mrdoombringer of pt + 1xdoe'z biggezt fan !!!
 
 ItzskeetXD662 of pt!!
 
-<a href="https://github.com/pt-heavyfictkin">pt-heavyfictkin</a>, <a href="https://github.com/Ponytowns-rewards">ponytownz-rewardz</a>, <a href="https://github.com/daggerstruckmage">daggerztruckmage</a>, <a href="https://github.com/piddlesjet">piddlezjet</a>, <a href="https://github.com/pt-everypony">pt-everypony</a>, <a href="https://github.com/THE-TEMPIST">THE-TEMPIZT</a>, <a href="https://github.com/pony-town-nominations">pony-town-nominationz</a>, <a href="https://github.com/Bunny-town">bunny-town</a>, <a href="https://github.com/juminotown">juminotown</a>
+<a href="https://github.com/pt-heavyfictkin">pt-heavyfictkin</a>, <a href="https://github.com/Ponytowns-rewards">ponytownz-rewardz</a>, <a href="https://github.com/daggerstruckmage">daggerztruckmage</a>, <a href="https://github.com/piddlesjet">piddlezjet</a>, <a href="https://github.com/pt-everypony">pt-everypony</a>, <a href="https://github.com/THE-TEMPIST">THE-TEMPIZT</a>, <a href="https://github.com/pony-town-nominations">pony-town-nominationz</a>, <a href="https://github.com/Bunny-town">bunny-town</a>, <a href="https://github.com/juminotown">juminotown</a>, <a href="https://github.com/pt-fandom">pt-fandom</a>
 
 craig tucker of pt !
 
