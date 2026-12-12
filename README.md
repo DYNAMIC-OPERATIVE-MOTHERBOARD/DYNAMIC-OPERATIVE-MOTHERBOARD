@@ -6,7 +6,7 @@
 
   <a href="https://rentry.co/tropfan"><img src="https://64.media.tumblr.com/9396d0419122b6a6b1178811c5f5a8d3/113ddf0571b3691d-c4/s250x400/e4edb513c4fe9f6cafaa71dc12fafe93a2d9e96e.pnj" width="150"></a> <a href="https://russell-mcclue.straw.page"><img src="https://64.media.tumblr.com/0b4a85c955cda44a17d336b8d9806560/80f294a64e90ba6a-4c/s250x400/178ddd2e94971de079d548d2f43a564b3ff18829.pnj" width="150"></a> <br> <a href="https://pronouns.cc/@IGNTR"><img src="https://64.media.tumblr.com/5219e67c539da347cc95b6cf538a450c/113ddf0571b3691d-02/s250x400/3ccaddde28df81c4b7121ffc5d9aca4bf80d0718.pnj" width="150"></a> <a href="https://ivandrew.atabook.org/"><img src="https://64.media.tumblr.com/0a71b12dd4e8d0445988339de52d9d13/113ddf0571b3691d-13/s250x400/cee3ffd18a6b1d440d58131d4c2bcf6496cfa92b.pnj" width="150"></a>
 
-<a href="https://github.com/PT-OF-CHRISTMAS">IM ON THE NAUGHTY LIST muahahahaha im zo evil!!!! evil laptop taking over pt!!!! muahahahaha! everyone will be green machinez under my reign!!!!!</a>
+<a href="https://github.com/PT-OF-CHRISTMAS">IM ON THE NAUGHTY LIST muahahahaha im zo evil!!!! evil dezktop computer taking over pt!!!! muahahahaha! everyone will be green machinez under my reign!!!!!</a>
 
 <details>
 <summary><img src="https://64.media.tumblr.com/c2ab41b4768b4b0da36e929541eab47d/d3e7e4d73703c390-fa/s400x600/4901179360cfa2e6df5bdb8b9cfe10a30cd1f609.pnj" alt="titles !!!" width="100"></summary>
