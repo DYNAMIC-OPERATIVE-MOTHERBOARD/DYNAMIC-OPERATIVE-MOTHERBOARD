@@ -73,6 +73,8 @@ thank u 4 all da n0minationz, yaya!!!
 
 <img src="https://64.media.tumblr.com/b643153e6399a6a25089d3ef3d9368dc/922cbd8bf6fdd09a-f0/s1280x1920/099dd0486b03b354478698065d9af029e2267632.pnj">
 
+<img src="https://64.media.tumblr.com/d585ad13927aaa2dd27b7a07a739abaf/6cff28487214941d-2b/s1280x1920/d34aa9143a45d81a12801317b7d876dc05fe3070.pnj">
+
 will add more! ily all zo much ! 💚
 
 </div>
