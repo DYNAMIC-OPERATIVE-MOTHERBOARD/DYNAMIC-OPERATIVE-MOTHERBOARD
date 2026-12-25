@@ -8,8 +8,35 @@
 
 <a href="https://github.com/PT-OF-CHRISTMAS">IM ON THE NAUGHTY LIST muahahahaha im zo evil!!!! evil dezktop computer taking over pt!!!! muahahahaha! everyone will be green machinez under my reign!!!!!</a>
 
+<div align="center"> <a href="https://rentry.co/WOUNDEDPRIDE/"><img src="https://64.media.tumblr.com/a9875e143a32070ed9765cdea860b673/9c8a70618f43c02c-90/s400x600/4210f412adcec55122abaf00edea74360c182356.pnj" width="150">
+
 <details>
-<summary><img src="https://64.media.tumblr.com/c2ab41b4768b4b0da36e929541eab47d/d3e7e4d73703c390-fa/s400x600/4901179360cfa2e6df5bdb8b9cfe10a30cd1f609.pnj" alt="titles !!!" width="100"></summary>
+<summary><img src="https://64.media.tumblr.com/0bdac5d1f1584123389d9715859596ba/9c8a70618f43c02c-18/s400x600/eadcc222248dbeebc81f1310cd265b57e91cd304.pnj" alt="fullfics" width="150"></summary>
+
+<div align="center">
+
+<br>
+
+hi! ive realized that doublez of my permazhiftz and fullficz follow me, and i want to zay that i dont want doublez and yumez of theze characterz interacting with me (unlezz we are already friendz or you arent open about it) az i zee theze characterz az/in myzelf.
+
+[what iz a fullfic?](https://github.com/drfunkbeat)
+
+[mizconceptions about fullficz](https://github.com/drfunkbeat)
+
+my permazhiftz
+
+[**mr.**](https://supermarioglitchy4.fandom.com/wiki/Mr._WPNZ)[**wpnz**](https://calling-all-villains.fandom.com/wiki/WPNZ), [**craig tucker**](https://southpark.wiki.gg/wiki/Craig_Tucker), [**vox**](https://hazbinhotel.fandom.com/wiki/Vox), [**mafi**](https://forsaken2024.fandom.com/wiki/C00lkidd/Skins#Mafioso)[**oso**](https://forsaken.wiki/Skin:C00lkidd/Mafioso), [**guest**](https://oblivioushd.fandom.com/wiki/The_Last_Guest) [**1337**](https://forsaken2024.fandom.com/wiki/Guest_1337), [**russell mcclue**](https://tmirb.fandom.com/wiki/Russell_Mcclue)
+
+[**mrdoom**](https://roblox.fandom.com/wiki/Player:MrDoomBringer)[**bringer**](https://forsaken2024.fandom.com/wiki/Doombringer), [**itzskeetXD662**](https://roblox-webseries.fandom.com/wiki/ItzskeetXD662), [**wallter**](https://regretevator.fandom.com/wiki/Wallter), [**D.O.M**](https://zipped-up.fandom.com/wiki/D.O.M), [**datagen**](https://roblox-webseries.fandom.com/wiki/Datagen), [**user**](https://roblox-webseries.fandom.com/wiki/User), [**pilg**](https://roblox-construction-fanon.fandom.com/wiki/Pilgrim_Ragdoll)[**rim**](https://constructionrobloxwozezze.fandom.com/wiki/Pilgrim_Ragdoll)
+
+
+</div>
+
+</details>
+
+
+<details>
+<summary><img src="https://64.media.tumblr.com/c2ab41b4768b4b0da36e929541eab47d/d3e7e4d73703c390-fa/s400x600/4901179360cfa2e6df5bdb8b9cfe10a30cd1f609.pnj" alt="titles !!!" width="150"></summary>
 
 <div align="center">
 
@@ -57,7 +84,7 @@ thank u 4 all da n0minationz, yaya!!!
 
 
 <details>
-<summary><img src="https://64.media.tumblr.com/0a596b318538a3c2f774cce81d85b830/1d5f167178e9186b-0e/s400x600/799d7eddc4bb7b6bf18355d96b85e3b551bb8ede.pnj" alt="oomflingz" width="100"></summary>
+<summary><img src="https://64.media.tumblr.com/0a596b318538a3c2f774cce81d85b830/1d5f167178e9186b-0e/s400x600/799d7eddc4bb7b6bf18355d96b85e3b551bb8ede.pnj" alt="oomflingz" width="150"></summary>
 
 <div align="center">
 
