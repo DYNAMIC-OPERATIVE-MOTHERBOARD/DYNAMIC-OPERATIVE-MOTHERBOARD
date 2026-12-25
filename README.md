@@ -19,9 +19,9 @@
 
 hi! ive realized that doublez of my permazhiftz and fullficz follow me, and i want to zay that i dont want doublez and yumez of theze characterz interacting with me (unlezz we are already friendz or you arent open about it) az i zee theze characterz az/in myzelf.
 
-[what iz a fullfic?](https://github.com/drfunkbeat)
+[what iz a fullfic?](https://vt.tiktok.com/ZSteggQ1t/)
 
-[mizconceptions about fullficz](https://github.com/drfunkbeat)
+[mizconceptions about fullficz](https://vt.tiktok.com/ZStegHxEN/)
 
 my permazhiftz
 
