@@ -21,7 +21,7 @@ hi! ive realized that doublez of my permazhiftz and fullficz follow me, and i wa
 
 [what iz a fullfic?](https://vt.tiktok.com/ZSteggQ1t/)
 
-[mizconceptions about fullficz](https://vt.tiktok.com/ZStegHxEN/)
+[mizconceptionz about fullficz](https://vt.tiktok.com/ZStegHxEN/)
 
 my permazhiftz
 
