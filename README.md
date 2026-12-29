@@ -10,7 +10,7 @@
 
 <div align="center"> <a href="https://rentry.co/WOUNDEDPRIDE/"><img src="https://64.media.tumblr.com/a9875e143a32070ed9765cdea860b673/9c8a70618f43c02c-90/s400x600/4210f412adcec55122abaf00edea74360c182356.pnj" width="150">
 
-<details>
+<hi>
 <summary><img src="https://64.media.tumblr.com/0bdac5d1f1584123389d9715859596ba/9c8a70618f43c02c-18/s400x600/eadcc222248dbeebc81f1310cd265b57e91cd304.pnj" alt="fullfics" width="150"></summary>
 
 <div align="center">
