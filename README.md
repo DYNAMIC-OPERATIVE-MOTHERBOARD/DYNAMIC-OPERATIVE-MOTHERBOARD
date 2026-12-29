@@ -17,7 +17,7 @@
 
 <br>
 
-hi! ive realized that doublez of my permazhiftz and fullficz follow me, and i want to zay that i dont want doublez and yumez of theze characterz interacting with me (unlezz we are already friendz or you arent open about it) az i zee theze characterz az/in myzelf.
+hi! ive realized that doublez of my permazhiftz and fullficz follow me, and i want to zay that i dont want doublez and yumez of theze characterz interacting with me (unlezz we are already friendz or if i interacted firzt or you arent open about it) az i zee theze characterz az myzelf // i zee myzelf in theze characterz and they are me. me in the flezh. doublez make me extremely irritated and uncomfortable and will be blocked+hidden on zight.
 
 [what iz a fullfic?](https://vt.tiktok.com/ZSteggQ1t/)
 
